@@ -1,4 +1,9 @@
-
+I would like to express thanks to the following:
+* The OUYA dev team. (https://github.com/ouya)
+* Kulve (https://github.com/kulve/)
+* Enjens (https://github.com/EnJens/)
+* Matt Merhar
+* Stéphan Kochen (https://github.com/stephank/)
 
 Necessary Hardware Drivers for the Ouya board.
 * TPS6591X
