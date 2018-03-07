@@ -4,6 +4,8 @@ I would like to express thanks to the following:
 * Enjens (https://github.com/EnJens/)
 * Matt Merhar
 * Stéphan Kochen (https://github.com/stephank/)
+* Dmitry Osipenko (https://github.com/digetx)
+* Stephen Warren (https://github.com/swarren)
 
 Necessary Hardware Drivers for the Ouya board.
 * TPS6591X
