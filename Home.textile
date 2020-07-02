@@ -11,7 +11,7 @@ Building:
 
 Build the ouya_defconfig.
 Copy the arch/arm/boot/zImage to someplace safe.
-Cat arch/arm/boot/dts/tegra30-ouya.dtb >> your safe place zImage, you need >> which will append the device tree binary, > will overwrite the file.
+cat arch/arm/boot/dts/tegra30-ouya.dtb >> your safe place zImage. You need ">>" which will append the device tree binary to the zImage, > will overwrite the file.
 mkbootimg --kernel <your safe appended zImage> --ramdisk /dev/null --output zImage-android.bin (this makes it into an android compatible file)
 fastboot boot zImage-android.bin
 
