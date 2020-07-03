@@ -15,6 +15,8 @@ Copy the arch/arm/boot/zImage to someplace safe.
 cat arch/arm/boot/dts/tegra30-ouya.dtb >> your safe place zImage. You need ">>" which will append the device tree binary to the zImage, > will overwrite the file.
 mkbootimg --kernel <your safe appended zImage> --ramdisk /dev/null --output zImage-android.bin (this makes it into an android compatible file)
 fastboot boot zImage-android.bin
+It will mount and use the first USB hard drive partition as root (/dev/sda1).
+Place a functional arm7hf linux root userland here, Ubuntu 20.04 works well.
 
 I HIGHLY recommend hooking up a serial connection to the Ouya.
 
