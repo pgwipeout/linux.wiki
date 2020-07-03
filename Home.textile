@@ -7,8 +7,9 @@ I would like to express thanks to the following:
 * Dmitry Osipenko (https://github.com/digetx)
 * Stephen Warren (https://github.com/swarren)
 
-Building:
+Building for Ouya:
 
+Use the Ouya-v5.8 branch.
 Build the ouya_defconfig.
 Copy the arch/arm/boot/zImage to someplace safe.
 cat arch/arm/boot/dts/tegra30-ouya.dtb >> your safe place zImage. You need ">>" which will append the device tree binary to the zImage, > will overwrite the file.
